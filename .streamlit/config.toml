@@ -1,0 +1,3 @@
+[server]
+fileWatcherType = "auto"
+folderWatchBlacklist = ['market_data.duckdb', 'market_data.duckdb.wal', 'market_data.duckdb.tmp', '.git', '__pycache__']
